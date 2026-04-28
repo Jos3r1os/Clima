@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_cielo_degradado_mejorado"
+    android:backgroundTintMode="add"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:letterSpacing="0.15"
+        android:text="Clima App"
+        android:textAllCaps="true"
+        android:textColor="#FFFFFF"
+        android:textSize="13dp" />
+
+    <EditText
+        android:id="@+id/etCiudad"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/tvTitulo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/bg_search"
+        android:hint="Ingresa Una Ciudad"
+        android:inputType="text"
+        android:paddingStart="20dp"
+        android:paddingEnd="15dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAFFFFFF"
+        android:textSize="15dp" />
+
+    <Button
+        android:id="@+id/btBuscar"
+        android:layout_width="140dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/etCiudad"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#20FFFFFF"
+        android:letterSpacing="0.15"
+        android:text="Buscar"
+        android:textSize="14dp"
+        app:cornerRadius="100dp" />
+
+    <TextView
+        android:id="@+id/tvTemperatura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btBuscar"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="--°"
+        android:textColor="#FFFFFFFF"
+        android:textSize="90dp" />
+
+    <TextView
+        android:id="@+id/tvCiudad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTemperatura"
+        android:layout_centerHorizontal="true"
+        android:text="Ciudad, Pais"
+        android:textColor="#CCFFFFFF"
+        android:textSize="20dp"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:id="@+id/TvDescripcion"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvCiudad"
+        android:layout_centerHorizontal="true"
+        android:text="--"
+        android:textColor="#99FFFFFF"
+        android:textSize="15dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginBottom="50dp"
+        android:weightSum="3"
+
+        >
+
+
+        <LinearLayout
+            android:layout_width="1dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_card"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.1"
+                android:text="HUMEDAD"
+                android:textColor="#99FFFFFF"
+                android:textSize="13dp" />
+
+            <TextView
+                android:id="@+id/tvHumedad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--%"
+                android:textColor="#FFFFFF"
+                android:textSize="20dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="1dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_card"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.1"
+                android:text="VIENTO"
+                android:textColor="#99FFFFFF"
+                android:textSize="13dp" />
+
+            <TextView
+                android:id="@+id/tvViento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-- km/h"
+                android:textColor="#FFFFFFFF"
+                android:textSize="20dp"
+
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="1dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_card"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.1"
+                android:text="SENSACIÓN"
+                android:textColor="#99FFFFFF"
+                android:textSize="13dp" />
+
+            <TextView
+                android:id="@+id/tvSensacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--°"
+                android:textColor="#FFFFFFFF"
+                android:textSize="20dp"
+
+                />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+</RelativeLayout>
